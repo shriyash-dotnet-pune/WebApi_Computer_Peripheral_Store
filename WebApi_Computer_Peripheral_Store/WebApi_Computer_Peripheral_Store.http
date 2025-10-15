@@ -1,0 +1,6 @@
+@WebApi_Computer_Peripheral_Store_HostAddress = http://localhost:5159
+
+GET {{WebApi_Computer_Peripheral_Store_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
